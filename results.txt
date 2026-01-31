@@ -1,0 +1,70 @@
+Loading Orders...
+Orders shape: (10000, 6)
+Loading Users...
+Users shape: (3000, 4)
+Loading Restaurants...
+Restaurants shape: (500, 4)
+Final Dataset shape: (10000, 12)
+Saved final_food_delivery_dataset.csv
+
+Q1: City with highest revenue from Gold members:
+city
+Chennai      1080909.79
+Pune         1003012.32
+Bangalore     994702.59
+Hyderabad     896740.19
+
+Q2: Cuisine with highest Average Order Value:
+cuisine
+Mexican    808.021344
+Italian    799.448578
+Indian     798.466011
+Chinese    798.389020
+
+Q3: Distinct users with total orders > 1000: 2544
+
+Q4: Revenue by rating range:
+rating_range
+4.6 - 5.0    2197030.75
+3.0 - 3.5    2136772.70
+4.1 - 4.5    1960326.26
+3.6 - 4.0    1717494.41
+
+Q5: City with highest AOV (Gold members):
+city
+Chennai      808.459080
+Hyderabad    806.421034
+Bangalore    793.223756
+Pune         781.162243
+
+Q6: Cuisine counts and revenue:
+         Distinct Restaurants  Total Revenue
+cuisine                                     
+Mexican                   128     2085503.09
+Indian                    126     1971412.58
+Italian                   126     2024203.80
+Chinese                   120     1930504.65
+
+Q7: Percentage of orders by Gold members: 49.9%
+
+Q8: Restaurant with highest AOV (< 20 orders):
+                            order_count  avg_order_value
+restaurant_name_restaurant                              
+Restaurant_294                       13      1040.222308
+Restaurant_262                       18      1029.473333
+Restaurant_77                        12      1029.180833
+Restaurant_193                       15      1026.306667
+Restaurant_7                         16      1002.140625
+
+Q9: Revenue by combination:
+Gold + Indian: 979312.31
+Gold + Italian: 1005779.05
+Regular + Indian: 992100.27
+Regular + Chinese: 952790.9099999999
+
+Q10: Revenue by Quarter:
+quarter
+3    2037385.10
+4    2018263.66
+1    2010626.64
+2    1945348.72

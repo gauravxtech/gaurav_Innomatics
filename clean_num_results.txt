@@ -1,0 +1,6 @@
+1. Total orders by Gold members: 4987
+2. Total revenue from Hyderabad: 1889367
+3. Distinct users who placed orders: 2883
+4. AOV for Gold members: 797.15
+5. Orders for restaurants with rating >= 4.5: 3374
+6. Orders in Chennai by Gold members: 1337

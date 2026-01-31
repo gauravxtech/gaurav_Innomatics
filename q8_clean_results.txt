@@ -1,0 +1,6 @@
+                               order_count  total_revenue  avg_order_value
+restaurant_name                                                           
+Grand Cafe Punjabi                      32       24493.09       765.409063
+Grand Restaurant South Indian           29       24434.46       842.567586
+Ruchi Foods Chinese                     19       13045.46       686.603158
+Ruchi Mess Multicuisine                 40       34049.05       851.226250
